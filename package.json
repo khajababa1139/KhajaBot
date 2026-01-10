@@ -14,7 +14,7 @@
     "@replit/database": "^2.0.1",
     "discord.js": "^12.5.3",
     "distube": "^2.8.13",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "ffmpeg-static": "^4.3.0",
     "fs": "0.0.1-security",
     "got": "^11.8.2",
